@@ -2,9 +2,7 @@
 
 Replay-only source and proof data for the computer-assisted theorem
 
-\[
-\mathbb E^2\nrightarrow(\ell_2,\ell_{42}).
-\]
+$\mathbb E^2\nrightarrow(\ell_2,\ell_{42})$.
 
 The checked release contains a periodic coloring, a finite proof of the blue
 condition, and an independent C++ verifier. The repository intentionally does
