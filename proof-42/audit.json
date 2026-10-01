@@ -1,0 +1,39 @@
+{
+  "length": 42,
+  "mathematical_bundle_sha256": {
+    "blue.bin.xz": "b2328f7e6895e0af622822a4f5358115af6dc55229cb57d676d090790c25e18f",
+    "cartesian-coloring.json": "ca9bbd0652c0ea279ba3a440bfd3b24237263b575f551d6aba4854d600399f01",
+    "coloring.json": "ce407c08d66d606fc4a09d0d0b61113c0cfa7c73df69be26a0bfc2b882adbe87",
+    "theorem.cert": "40bd4dd8ce0a11f78c469df160a5562d4eb9d0d9877a4ea3aa05adcf562408f8"
+  },
+  "period": 17,
+  "purpose": "reproduction metadata; not a theorem premise",
+  "tooling_sha256": {
+    "Makefile": "78f7b2d9fda2c556a3930a1f88babc2e6a82fa091de4b612b73256e7c8a0c1c3",
+    "tools/source_manifest.py": "2929d64a867cf9480c2e5fc6fada0dd20d1b052fce399f35091d371241c1fa6b",
+    "verification/verify.py": "4480433848440075ada033d2cbf5e9236ba2eae3b9b0541bb5f368a2bfbbe628"
+  },
+  "verifier_source": {
+    "files": {
+      "Makefile": "78f7b2d9fda2c556a3930a1f88babc2e6a82fa091de4b612b73256e7c8a0c1c3",
+      "format/certificate.md": "f2cd4533f7d53228ba280a269f058b42c786f3c536fe14b74d95daf08b003d22",
+      "tools/source_manifest.py": "2929d64a867cf9480c2e5fc6fada0dd20d1b052fce399f35091d371241c1fa6b",
+      "verification/audit.py": "18fb0e6041d82b08fb51388974c2140b109eba67336a4d501f457d7e96a8eb70",
+      "verification/verify.py": "4480433848440075ada033d2cbf5e9236ba2eae3b9b0541bb5f368a2bfbbe628",
+      "verifier/arithmetic.hpp": "5820322839108cbd024a7fe27d8ce750c1acfb779ff35ee2cb4d2c7810d71e09",
+      "verifier/geometry.hpp": "149ebbb97bc1b4b2911fb78d4f19eb352df04bcf378c180c07ca6da83a139e68",
+      "verifier/input.hpp": "3710df0608b55d34219b1c2e465c89771d6b4f9c0f1306c3c9090ad51cf69f1b",
+      "verifier/interval.hpp": "fe9f9ff5058035d658ef68580e2aabd974aee590034f840395d52342da364182",
+      "verifier/io.hpp": "e791eb8cdfe455f64d8cf7538181f6688e914599d8f182925746cdcea0196e89",
+      "verifier/kernel.hpp": "5a93690582a4e01bf5d33e1a4f31da3c5b93c4232b79664fa56ccce9b87c8f66",
+      "verifier/main.cpp": "747e911ea7fe1e3a60502c1aa0324b156565b0e6eb82ec5524c2d067cce64d9d",
+      "verifier/policy.hpp": "4194d26164b4fa7d1ecc541073d01c960c63dae726fd45a04caea4d9af4f8d35",
+      "verifier/red.hpp": "9e0bc68e74b0be4313b0892df0800810c6cb8199abedcf059d3c11276273214b",
+      "verifier/theorem.hpp": "af27e755a06dfddba45d156078295eac07477bc100997fda64b1e72d65190cc5",
+      "verify_release.sh": "729d81dabb2b4e0544d446af5b16b712c8c9e32dfb438b7108fdad17095bf46f"
+    },
+    "manifest_hash": "219d4402e74efa257c20506e639f46147a6bdc503aa86d0f312868f92d9b0122",
+    "revision": "tree-sha256:102a5abb7ab10917b37801762af0ae92acd40698a3933fdbfce76122762cadf7"
+  },
+  "version": 1
+}

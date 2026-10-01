@@ -1,0 +1,54 @@
+# Native build output
+/generator/bin/
+/verification/bin/
+/build/
+*.o
+*.d
+*.a
+
+# Python and test caches
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# macOS and logs
+.DS_Store
+*.log
+
+# Generated local workspaces
+fresh_runs/
+results/
+runs/
+trash/
+fresh_coloring/
+better_coloring/
+
+# LaTeX and debug output from local tools
+/*.tex
+*.pdf
+*.aux
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.nav
+*.snm
+*.vrb
+*.dSYM/
+coloring_42x42.svg
+coloring_periodic.svg
+
+# Local configuration
+.env
+.env.*
+
+# Common-IR compiler scratch parts
+proof/.ir-parts/
+
+# Local archive of superseded working trees
+/archive/
