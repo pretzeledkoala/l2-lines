@@ -1,40 +1,14 @@
-# L2 lines
+# Verifying the ℓ₂, ℓ₃₅ coloring
 
-Replay-only source and proof data for the computer-assisted theorem
+This repository contains the exact periodic coloring of Gary Hu and Yumo Liu
+that avoids a red unit-distance pair and a blue 35-point unit-spaced progression.
 
-$\mathbb E^2\nrightarrow(\ell_2,\ell_{42})$.
-
-The checked release contains a periodic coloring, a finite proof of the blue
-condition, and an independent C++ verifier. The repository intentionally does
-not include the search programs, generated runs, manuscripts, or compiled
-binaries.
-
-## Verify the theorem
-
-On macOS, install the native dependencies once:
+From the repository root, run with Python 3:
 
 ```sh
-brew install gmp mpfr xz
+python3 polygon-coloring/verify_bigint.py polygon-coloring/coloring-35.txt 35
 ```
 
-Then replay the checked proof:
-
-```sh
-./verify_release.sh
-```
-
-The replay builds `verification/bin/proof_replay`, checks the exact red
-unit-distance inequalities, decompresses and verifies the complete blue proof,
-and then checks the recorded source and proof-data hashes. A successful run
-reports no red unit-distance pair and no blue `L_42`.
-
-The theorem file is `proof-42/theorem.cert`; the compressed blue proof is
-`proof-42/blue.bin.xz`. The remaining JSON files record the coloring data and
-the reproduction audit.
-
-## Scope
-
-The verifier is the trust boundary for this release. `proof-42/audit.json`
-records the source hashes used by the reproduction check. Search and generator
-code are intentionally excluded because they are not needed to verify the
-stated theorem.
+The verifier uses only the standard library and exact integer arithmetic.
+A successful run reports no red unit pair and confirms that every 35-point
+progression meets red, with 717,867 accepted boxes.

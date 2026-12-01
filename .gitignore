@@ -1,54 +1,26 @@
-# Native build output
-/generator/bin/
-/verification/bin/
+# Local manuscript and LaTeX build products
+/main.tex
+/main.pdf
+/main.aux
+/main.fdb_latexmk
+/main.fls
+/main.log
+/main.out
+/main.synctex.gz
+
+# Local construction and research files
+/polygon-coloring/*
+!/polygon-coloring/coloring-35.txt
+!/polygon-coloring/verify_bigint.py
+
+# Native and Python build products
 /build/
 *.o
-*.d
-*.a
-
-# Python and test caches
+*.dSYM/
 __pycache__/
-.pytest_cache/
 *.pyc
 
-# macOS and logs
+# Finder and local configuration
 .DS_Store
-*.log
-
-# Generated local workspaces
-fresh_runs/
-results/
-runs/
-trash/
-fresh_coloring/
-better_coloring/
-
-# LaTeX and debug output from local tools
-/*.tex
-*.pdf
-*.aux
-*.fdb_latexmk
-*.fls
-*.out
-*.synctex.gz
-*.toc
-*.bbl
-*.blg
-*.bcf
-*.run.xml
-*.nav
-*.snm
-*.vrb
-*.dSYM/
-coloring_42x42.svg
-coloring_periodic.svg
-
-# Local configuration
 .env
 .env.*
-
-# Common-IR compiler scratch parts
-proof/.ir-parts/
-
-# Local archive of superseded working trees
-/archive/
