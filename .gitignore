@@ -10,7 +10,7 @@
 
 # Local construction and research files
 /polygon-coloring/*
-!/polygon-coloring/coloring-35.txt
+!/polygon-coloring/coloring-32.txt
 !/polygon-coloring/verify_bigint.py
 
 # Native and Python build products

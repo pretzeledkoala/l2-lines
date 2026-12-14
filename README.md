@@ -1,14 +1,27 @@
-# Verifying the ℓ₂, ℓ₃₅ coloring
+# Verifying the ℓ₂, ℓ₃₂ coloring
 
-This repository contains the exact periodic coloring of Gary Hu and Yumo Liu
-that avoids a red unit-distance pair and a blue 35-point unit-spaced progression.
+Gary Hu and Yumo Liu's periodic coloring of the plane avoids red pairs
+at unit distance and blue progressions of 32 points at unit spacing.
 
-From the repository root, run with Python 3:
+Only [the polygon data](polygon-coloring/coloring-32.txt) and
+[the verifier](polygon-coloring/verify_bigint.py) are needed.
+From the repository root, run the following command with Python 3.
 
 ```sh
-python3 polygon-coloring/verify_bigint.py polygon-coloring/coloring-35.txt 35
+python3 polygon-coloring/verify_bigint.py polygon-coloring/coloring-32.txt 32
 ```
 
-The verifier uses only the standard library and exact integer arithmetic.
-A successful run reports no red unit pair and confirms that every 35-point
-progression meets red, with 717,867 accepted boxes.
+The verifier uses integer arithmetic and the Python standard library.
+It checks the red condition and verifies that every 32-point progression
+meets red, accepting 1,152,439 of 2,304,876 boxes after subdivision.
+
+The data file uses units of 10⁻⁷. Its first line gives the integers
+a, b, c for the periods (a, 0) and (b, c), followed by the polygon count.
+Each polygon begins with its vertex count and lists the vertices in
+counterclockwise order. The closed polygons and all their translates
+by the period lattice are red. All other points are blue.
+
+The final two lines give a blue 31-point progression and a radius.
+The verifier checks that the closed disks of radius 0.052 around its
+terms must stay blue whenever the red set is enlarged without creating
+a unit-distance pair.
